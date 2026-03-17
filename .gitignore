@@ -1,0 +1,50 @@
+
+node_modules/
+unpackage/
+
+## Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+## Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+## Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+## Sensitive files
+*.keystore
+*.jks
+*.key
+*.p12
+*.pem
+*.cert
+.env
+.env.local
+.env.*.local
+
+## uni-app specific
+.hbuilderx/
+uni_modules/.DS_Store
+unpackage/dist/
+unpackage/cache/
+
+## App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+

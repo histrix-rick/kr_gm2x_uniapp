@@ -1,0 +1,23 @@
+
+{
+	"uni-datetime-picker.selectDate": "날짜 선택",
+	"uni-datetime-picker.selectTime": "시간 선택",
+	"uni-datetime-picker.selectDateTime": "날짜와 시간 선택",
+	"uni-datetime-picker.startDate": "시작 날짜",
+	"uni-datetime-picker.endDate": "종료 날짜",
+	"uni-datetime-picker.startTime": "시작 시간",
+	"uni-datetime-picker.endTime": "종료 시간",
+	"uni-datetime-picker.ok": "확인",
+	"uni-datetime-picker.clear": "지우기",
+	"uni-datetime-picker.cancel": "취소",
+	"uni-datetime-picker.year": "년",
+	"uni-datetime-picker.month": "월",
+	"uni-calender.SUN": "일",
+	"uni-calender.MON": "월",
+	"uni-calender.TUE": "화",
+	"uni-calender.WED": "수",
+	"uni-calender.THU": "목",
+	"uni-calender.FRI": "금",
+	"uni-calender.SAT": "토",
+	"uni-calender.confirm": "확인"
+}

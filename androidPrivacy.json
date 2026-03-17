@@ -1,0 +1,38 @@
+{
+    "version" : "1",
+    "prompt" : "template",
+    "title" : "%androidPrivcacy.text8%",
+    "message" : "%androidPrivcacy.text9%",
+    "buttonAccept" : "%androidPrivcacy.text10%",
+    "buttonRefuse" : "%androidPrivcacy.text11%",
+    "hrefLoader" : "system",
+    "backToExit" : "false",
+    "second" : {
+        "title" : "%androidPrivcacy.title%",
+        "message" : "%androidPrivcacy.text1%<a href=\"https://sites.google.com/view/gm2xppp/首页\">%androidPrivcacy.text2%</a>%androidPrivcacy.text3%<a href=\"https://sites.google.com/view/gm2xpp/首页\">%androidPrivcacy.text4%</a>，%androidPrivcacy.text5%。",
+        "buttonAccept" : "%androidPrivcacy.text6%",
+        "buttonRefuse" : "%androidPrivcacy.text7%"
+    },
+    "disagreeMode" : {
+        "support" : false,
+        "loadNativePlugins" : false,
+        "visitorEntry" : false,
+        "showAlways" : false
+    },
+    "styles" : {
+        "backgroundColor" : "#fff",
+        "borderRadius" : "5px",
+        "title" : {
+            "color" : "#000"
+        },
+        "buttonAccept" : {
+            "color" : "#8BC56C"
+        },
+        "buttonRefuse" : {
+            "color" : "#333333"
+        },
+        "buttonVisitor" : {
+            "color" : "#333333"
+        }
+    }
+}

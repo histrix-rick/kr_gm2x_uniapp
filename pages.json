@@ -1,0 +1,493 @@
+{
+	"tabBar": {
+		"color": "#666666",
+		"selectedColor": "#8BC56C",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+				"pagePath": "pages/tabbars/home",
+				"iconPath": "static/tab_home.png",
+				"selectedIconPath": "static/tab_home_selected.png",
+				"text": "홈"
+			},
+			{
+				"pagePath": "pages/tabbars/wealth",
+				"iconPath": "static/tab_wealth.png",
+				"selectedIconPath": "static/tab_wealth_selected.png",
+				"text": "회원혜택"
+			}, 
+			{
+				"pagePath": "pages/tabbars/cart",
+				"iconPath": "static/tab_cart.png",
+				"selectedIconPath": "static/tab_cart_selected.png",
+				"text": "장바구니"
+			},
+			{
+				"pagePath": "pages/tabbars/mine",
+				"iconPath": "static/tab_mine.png",
+				"selectedIconPath": "static/tab_mine_selected.png",
+				"text": "마이페이지"
+			}
+		]
+	},
+
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+	
+		{
+			"path": "pages/tabbars/home",
+			"style": {
+				"navigationBarTitleText": "%home.title%",
+				"navigationBarBackgroundColor": "#ffffff",
+				"backgroundColor": "#ffffff",
+				"titleColor": "#8BC56C",
+				"navigationStyle": "custom"
+			}
+		},
+		
+		{
+			"path": "pages/promotion/tree",
+			"style": {
+			
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					// 将回弹属性关掉
+					"bounce": "none"
+				},
+				"disableScroll":true,
+				"navigationBarTitleText": "%tree.title%"
+			}
+		},
+
+		{
+			"path": "pages/loginRegist/login",
+			"style": {
+				"navigationBarTitleText": "%login.login%"
+			}
+		},
+
+
+
+
+		{
+			"path": "pages/tabbars/cart",
+			"style": {
+				"navigationBarTitleText": "%cart.title%",
+				"onReachBottomDistance": 50
+			}
+
+		},
+
+		{
+			"path": "pages/tabbars/mine",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/goods/goodsDetail",
+			"style": {
+				"navigationBarTitleText": "%home.goodsDetailTitle%"
+			}
+		},
+
+		{
+			"path": "pages/loginRegist/passwordAccount",
+			"style": {
+				"navigationBarTitleText": "%login.chooseLoginAccount%"
+			}
+		},
+
+		{
+			"path": "pages/loginRegist/forgetPassword",
+			"style": {
+				"navigationBarTitleText": "%login.changeLoginPwdTitlee33%"
+			}
+		},
+
+
+
+		{
+			"path": "pages/loginRegist/loginAccount",
+			"style": {
+				"navigationBarTitleText": "%login.chooseLoginAccount%"
+			}
+		},
+
+		{
+			"path": "pages/loginRegist/regist",
+			"style": {
+				"navigationBarTitleText": "%login.regist%"
+			}
+		},
+		{
+			"path": "pages/goods/goodsList",
+			"style": {
+				"navigationBarTitleText": "%home.goodsListTitle%"
+			}
+		},
+
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/loginRegist/resetPassword",
+			"style": {
+				"navigationBarTitleText": "%login.resetPwdTitle%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/goods/createOrder",
+			"style": {
+				"navigationBarTitleText": "%order.createOrderTitle%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/address/address",
+			"style": {
+				"navigationBarTitleText": "%address.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/address/eidtAddress",
+			"style": {
+				"navigationBarTitleText": "%address.title2%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/mineInfo/mineInfo",
+			"style": {
+				"navigationBarTitleText": "%mineinfo.set%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/mineInfo/balance",
+			"style": {
+				"navigationBarTitleText": "%wallet.title%",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/mineInfo/bankCard",
+			"style": {
+				"navigationBarTitleText": "%bankCard.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/goods/paySucesss",
+			"style": {
+				"navigationBarTitleText": "%order.paySuccess%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/mineInfo/transfer",
+			"style": {
+				"navigationBarTitleText": "%transfer.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/mineInfo/withdraw",
+			"style": {
+				"navigationBarTitleText": "%withdraw.title%",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"bounce": "none",
+					"titleNView": {
+						"buttons": [{
+							"fontSize": "15px",
+							"text": "%withdraw.record%",
+							"color":"#346AFF"
+						}]
+				
+					}
+				}
+			}
+		},
+		{
+			"path": "pages/mineInfo/walletDetail",
+			"style": {
+				"navigationBarTitleText": "%wallet.detailListTitle%",
+				"enablePullDownRefresh": false
+				
+			}
+		},
+		{
+			"path": "pages/mineInfo/order",
+			"style": {
+				"navigationBarTitleText": "%orderlist.mineOrder%",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path" : "pages/mineInfo/withdrawHistory",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%withdrawHistory.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/withdrawHistoryDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%withdrawHistoryDetail.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/orderDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%orderDetail.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/tabbars/wealth",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/loginRegist/deleteAccount",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%login.deleteAccount%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/wealth/wealthIncomeDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%wealthIncome.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/wealth/performanceDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%wealthPerformance.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/wealth/returnMoneyDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%returnMoney.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		
+		{
+			"path" : "pages/wealth/fans",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%fans.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/wealth/opFans",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%opfans.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/secure",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%mineinfo.secure%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/deregister",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%deregister.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/deregisterPrivacy",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%deregister.title2%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/aboutUs",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%abount.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/loginRegist/agreement",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%agreement.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/mineInfo/language",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%mineinfo.languTitle%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/promotion/promotion",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%promotion.daily%",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom",
+				"navigationBarTextStyle": "white"
+				
+			}
+		},
+		{
+			"path" : "pages/promotion/store",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%store.title%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/goods/payFail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%paySuucess.fail%"
+			}
+		},
+		{
+			"path" : "pages/goods/orderWeb",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/goods/tossPaySuccess",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/address/editAddressWeb",
+			"style" : 
+			{
+				"navigationBarTitleText": "%address.title2%",
+				"enablePullDownRefresh": false
+				
+			}
+		},
+		{
+			"path" : "pages/address/kakaoAddressFind",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/goods/goodsSearchList",
+			"style" : 
+			{
+				"navigationBarTitleText" : "%search.searchTitle%",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/promotion/news",
+			"style" : 
+			{
+				"navigationBarTitleText" : "Treat Tea"
+			}
+		},
+		{
+			"path" : "pages/address/editAddressWebview",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/loginRegist/shareDownload",
+			"style" : 
+			{
+				"navigationBarTitleText" : "Treat Tea"
+			}
+		}
+		,
+		{
+			"path" : "pages/goods/tossPayment",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/goods/easypayRusult",
+			"style" : 
+			{
+				"navigationBarTitleText" : "결제 결과"
+			}
+		}
+		
+
+	,{
+    "path": "uni_modules/guyue-updater/pages/updater",
+    "style": {
+        "app-plus": {
+            "animationDuration": 200,
+            "animationType": "fade-in",
+            "background": "transparent",
+            "backgroundColorTop": "transparent",
+            "bounce": "none",
+            "popGesture": "none",
+            "scrollIndicator": false,
+            "titleNView": false
+        },
+        "backgroundColor": "transparent",
+        "disableScroll": true,
+        "navigationStyle": "custom"
+    }
+}
+],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "Treat Tea",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#ffffff"
+	},
+	"uniIdRouter": {}
+}

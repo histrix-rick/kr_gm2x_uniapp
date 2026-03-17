@@ -1,0 +1,194 @@
+{
+    "name" : "TreatTea",
+    "appid" : "__UNI__A7E6830",
+    "description" : "",
+    "versionName" : "1.2.7",
+    "versionCode" : 154,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : false,
+            "waiting" : false,
+            "autoclose" : false,
+            "delay" : 0
+        },
+        /* 模块配置 */
+        "modules" : {
+            "Geolocation" : {},
+            "Camera" : {},
+            "Share" : {}
+        },
+        "locales" : {
+            "ko" : {
+                "name" : "TreatTea",
+                "ios" : {
+                    "privacyDescription" : {
+                        "NSPhotoLibraryUsageDescription" : "개인 프로필 사진을 수정하려면 앨범을 읽어야 합니다.",
+                        "NSPhotoLibraryAddUsageDescription" : "개인 프로필 사진을 수정하려면 앨범을 읽어야 합니다.",
+                        "NSLocationWhenInUseUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                        "NSLocationAlwaysUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                        "NSLocationAlwaysAndWhenInUseUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                        "NSCameraUsageDescription" : "프로필 사진을 수정하려면 카메라가 사진을 찍어야 합니다."
+                    }
+                },
+                "android" : {}
+            },
+            "zh" : {
+                "name" : "트릿티",
+                "ios" : {
+                    // "NSPhotoLibraryUsageDescription" : "修改您的个人头像需要读取相册",
+                    // "NSPhotoLibraryAddUsageDescription" : "修改您的个人头像需要读取相册",
+                    // "NSLocationWhenInUseUsageDescription" : "修改地址，活动打卡需要您的位置信息",
+                    // "NSLocationAlwaysUsageDescription" : "修改地址，活动打卡需要您的位置信息",
+                    // "NSLocationAlwaysAndWhenInUseUsageDescription" : "修改地址，活动打卡需要您的位置信息",
+                    // "NSCameraUsageDescription" : "修改您的个人头像需要摄像头拍摄照片"
+                    "NSPhotoLibraryUsageDescription" : "개인 프로필 사진을 수정하려면 앨범을 읽어야 합니다.",
+                    "NSPhotoLibraryAddUsageDescription" : "개인 프로필 사진을 수정하려면 앨범을 읽어야 합니다.",
+                    "NSLocationWhenInUseUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                    "NSLocationAlwaysUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                    "NSCameraUsageDescription" : "프로필 사진을 수정하려면 카메라가 사진을 찍어야 합니다."
+                },
+                "android" : {}
+            }
+        },
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.CALL_PHONE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\" />",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\" />",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\" />"
+                ],
+                "minSdkVersion" : 29,
+                "targetSdkVersion" : 35,
+                "abiFilters" : [ "armeabi-v7a", "arm64-v8a", "x86" ],
+                "excludePermissions" : [],
+                "schemes" : "gm2xtreattea"
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "dSYMs" : false,
+                "idfa" : false,
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "개인 프로필 사진을 수정하려면 앨범을 읽어야 합니다.",
+                    "NSPhotoLibraryAddUsageDescription" : "개인 프로필 사진을 수정하려면 앨범을 읽어야 합니다.",
+                    "NSLocationWhenInUseUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                    "NSLocationAlwaysUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription" : "주소를 수정하고 활동 체크인을 위해 귀하의 위치 정보가 필요합니다.",
+                    "NSCameraUsageDescription" : "프로필 사진을 수정하려면 카메라가 사진을 찍어야 합니다."
+                },
+                "urltypes" : "gm2xtreattea",
+                "urlschemewhitelist" : "kakaolink,kakaoplus,kakaokompassauth,comgooglemaps",
+                "capabilities" : {
+                    "entitlements" : {
+                        "com.apple.developer.associated-domains" : [ "applinks:oia.gm2x.com" ]
+                    }
+                }
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {
+                "ad" : {},
+                "geolocation" : {
+                    "system" : {
+                        "__platform__" : [ "ios", "android" ]
+                    }
+                },
+                "share" : {},
+                "maps" : {}
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "unpackage/res/icons/72x72.png",
+                    "xhdpi" : "unpackage/res/icons/96x96.png",
+                    "xxhdpi" : "unpackage/res/icons/144x144.png",
+                    "xxxhdpi" : "unpackage/res/icons/192x192.png"
+                },
+                "ios" : {
+                    "appstore" : "unpackage/res/icons/1024x1024.png",
+                    "ipad" : {
+                        "app" : "unpackage/res/icons/76x76.png",
+                        "app@2x" : "unpackage/res/icons/152x152.png",
+                        "notification" : "unpackage/res/icons/20x20.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "proapp@2x" : "unpackage/res/icons/167x167.png",
+                        "settings" : "unpackage/res/icons/29x29.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "spotlight" : "unpackage/res/icons/40x40.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png"
+                    },
+                    "iphone" : {
+                        "app@2x" : "unpackage/res/icons/120x120.png",
+                        "app@3x" : "unpackage/res/icons/180x180.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "notification@3x" : "unpackage/res/icons/60x60.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "settings@3x" : "unpackage/res/icons/87x87.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png",
+                        "spotlight@3x" : "unpackage/res/icons/120x120.png"
+                    }
+                }
+            },
+            "splashscreen" : {
+                "useOriginalMsgbox" : true,
+                "iosStyle" : "storyboard",
+                "androidStyle" : "default",
+                "ios" : {
+                    "storyboard" : "GM2XCustomStoryboard.zip"
+                },
+                "android" : {
+                    "hdpi" : "static/IMG_202501153287_480x762.png",
+                    "xhdpi" : "static/IMG_202501157368_720x1424.png",
+                    "xxhdpi" : "static/IMG_202501157716_1080x1882.png"
+                }
+            }
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "2",
+    "h5" : {
+        "title" : "TreatTea",
+        "template" : "index2.html"
+    },
+    "fallbackLocale" : "ko",
+    "locale" : "ko"
+}
